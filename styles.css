@@ -1,0 +1,398 @@
+/* .{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+} */
+.banner{
+    width: 100%;
+    height: 100vh;
+    /* background-image: linear-gradient(rgba(0,0,0,0.75)), url(e09ff4bff711db513bdf730f0d511616.jpg); */
+    background-image: url(cube.webp);
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    width: 110px;
+    cursor: pointer;
+   
+}
+
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+
+.navbar ul li a{
+    text-decoration: inherit;
+    color: red;
+    text-transform: uppercase;
+}
+
+.navbar ul li::after{
+    content: '';
+    height: 3px;
+    width: 0;
+    background: #009688;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+
+.navbar ul li:hover::after{
+    width: 100%;
+}
+
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: aliceblue;
+}
+
+.content h1{
+    font-size: 70px;
+    margin-top: 80px;
+    text-transform: uppercase;
+}
+.content p{
+    margin: 20px auto;
+    font-weight: 100;
+    line-height: 25px;
+}
+
+button{
+    width: 200px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20px 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #009688;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+span{
+    background: #009688;
+    height: 100%;
+    width: 0;
+    border-radius: 25px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+button:hover span{
+    width: 100%;
+}
+button:hover{
+    border: none;
+}
+/* .main{
+    width: 98.6%;
+    height: 100vh;
+    background-color: #009688;
+    font-size: 20px;
+    font-weight: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 10px;
+    color: aliceblue;
+    background: url(HomeWithLeaves.avif);
+    background-size: cover;
+    background-attachment: scroll;
+} */
+
+#offer{
+    padding: 150px 50px;
+}
+.offer-row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.offer-left-col{
+    flex-basis: 50%;
+    max-width: 500px;
+}
+.offer-right-col{
+    flex-basis: 50%;
+}
+.offer-right-col{
+    max-width: 600px;
+}
+.offer-right-col img {
+    width: 100%;
+}
+.offer-left-col h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #009688;
+}
+.offer-left-col p{
+    margin: 20px 0px;
+    color: crimson;
+    font-size: 25px;
+}
+.offer-left-col button{
+    color: crimson;
+    font-size: 20px;
+    background-color: lightsalmon;
+    border: 2px solid lightseagreen;
+}
+.offer-left-col button:hover{
+    background-color: lightcoral;
+    border: 2px solid blue;
+}
+
+#selling{
+    padding: 15px;
+}
+#selling h1 {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 5px 5px 5px orange;
+}
+.selling-row{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.selling-box {
+    flex-basis: 30%;
+    text-align: center;
+}
+.selling-box img {
+    width: 100%;
+}
+
+.selling-box > div {
+    background: rgba(0,0,0,0.05);
+}
+.selling-box h3{
+    margin: 10px 0px;
+}
+.selling-box1 {
+    margin: 20px 0;
+    flex-basis: 30%;
+    text-align: center;
+}
+.selling-box1 img {
+    width: 100%;
+    height: 350px;
+    background: rgba(0,0,0,0.05);
+    box-shadow: 0 0 20px 20px rgba(0,0,0,0.1);
+    transition: 0.5s all;
+}
+.selling-box1 img:hover{
+    transform: scale(1.2);
+    z-index: 2;
+}
+
+#footer{
+    padding: 50px 50px;
+}
+.subscribe{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.subscribe input{
+    width: 50%;
+    padding: 10px;
+    border: 2px lightcoral solid;
+    /* background: rgba(0,0,0,0.05); */
+    background: lightgoldenrodyellow;
+    outline: none;
+} 
+.subscribe button{
+    padding: 10px;
+    border: 3px solid lightgreen;
+    outline: none;
+    color: white;
+    background: brown;
+    transition: 0.5s;
+}
+.subscribe button:hover{
+    background-color: lightsalmon;
+}
+.footer-row{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.footer-row p{
+    color: gray;
+    margin: 10px 0px;
+}
+.link{
+    text-decoration: none;
+    list-style: none;
+}
+.footer1{
+    padding-top: 800px;
+}
+
+/* ========================================================================= */
+/* RESPONSIVE MEDIA QUERY (0px se 900px tak)              */
+/* ========================================================================= */
+@media screen and (max-width: 900px) {
+    
+    /* 1. Navbar Adjustment */
+    .navbar {
+        width: 95%;
+        padding: 20px 10px;
+        flex-direction: column; /* Logo upar, menu links neeche */
+        gap: 15px;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .navbar ul {
+        text-align: center;
+    }
+
+    .navbar ul li {
+        margin: 8px 10px; /* Mobile par links ke beech kam gap */
+    }
+
+    .navbar ul li a {
+        font-size: 14px;
+    }
+
+    /* 2. Banner & Hero Content */
+    .banner {
+        height: auto;
+        min-height: 82vh;
+        padding-bottom: 40px;
+    }
+
+    .content {
+        position: relative;
+        top: auto;
+        transform: none;
+        padding: 40px 20px 0 20px;
+    }
+
+    .content h1 {
+        font-size: 36px; /* 70px se chota karke mobile fit kiya */
+        margin-top: 20px;
+    }
+
+    .content p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    button {
+        width: 160px;
+        padding: 12px 0;
+        margin: 10px 5px;
+    }
+
+    /* 3. Offer Section */
+    #offer {
+        padding: 60px 20px; /* 150px 50px ki jagah mobile friendly padding */
+    }
+
+    .offer-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .offer-left-col,
+    .offer-right-col {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .offer-left-col h1 {
+        font-size: 30px;
+    }
+
+    .offer-left-col p {
+        font-size: 18px;
+    }
+
+    /* 4. Selling Section Cards */
+    #selling {
+        padding: 40px 20px;
+    }
+
+    #selling h1 {
+        font-size: 34px;
+    }
+
+    .selling-row {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .selling-box,
+    .selling-box1 {
+        flex-basis: 100%;
+        width: 100%;
+        max-width: 400px; /* Tablet par card bahut zyada chauda na ho */
+        margin: 10px auto;
+    }
+
+    .selling-box1 img {
+        height: 280px;
+        object-fit: cover;
+    }
+
+    /* Mobile par hover zoom thoda kam kiya taaki screen se bahar na nikle */
+    .selling-box1 img:hover {
+        transform: scale(1.05);
+    }
+
+    /* 5. Footer & Subscribe Section */
+    #footer {
+        padding: 40px 20px;
+    }
+
+    .subscribe input {
+        width: 90%; /* Mobile par input box chauda dikhega */
+        margin-bottom: 10px;
+    }
+
+    .subscribe button {
+        width: 90%;
+        margin: 5px auto;
+    }
+
+    .footer-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer1 {
+        padding-top: 40px; /* 800px ka extra gap hata diya */
+    }
+}
